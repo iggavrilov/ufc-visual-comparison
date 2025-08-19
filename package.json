@@ -1,0 +1,20 @@
+{
+  "name": "ufc-screenshot-comparison",
+  "version": "1.0.0",
+  "type": "commonjs",
+  "main": "compareScreenshots.js",
+  "scripts": {
+    "start": "node compareScreenshots.js",
+    "config-file": "node generate-backstop-config.js",
+    "reference": "backstop reference",
+    "test": "backstop test"
+  },
+  "dependencies": {
+    "puppeteer": "^19.1.1",
+    "pixelmatch": "^5.0.2",
+    "fs-extra": "^10.0.0",
+    "pngjs": "^7.0.0",
+    "backstopjs": "^6.0.0"
+  },
+  "license": "MIT"
+}

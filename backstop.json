@@ -1,0 +1,227 @@
+{
+  "id": "backstop_default",
+  "viewports": [
+    {
+      "label": "desktop",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "label": "mobile",
+      "width": 390,
+      "height": 844
+    }
+  ],
+  "scenarios": [
+    {
+      "label": "Scenario 1: trending/all",
+      "url": "https://ufc:endeavor@test.ufc.com/trending/all?disableAnimations",
+      "referenceUrl": "https://www.ufc.com/trending/all?disableAnimations",
+      "selectors": [
+        "document"
+      ],
+      "delay": 5000,
+      "misMatchThreshold": 0.1,
+      "onReadyScript": "onReady.js",
+      "readyTimeout": 120000
+    },
+    {
+      "label": "Scenario 2: rankings",
+      "url": "https://ufc:endeavor@test.ufc.com/rankings?disableAnimations",
+      "referenceUrl": "https://www.ufc.com/rankings?disableAnimations",
+      "selectors": [
+        "document"
+      ],
+      "delay": 5000,
+      "misMatchThreshold": 0.1,
+      "onReadyScript": "onReady.js",
+      "readyTimeout": 120000
+    },
+    {
+      "label": "Scenario 3: events",
+      "url": "https://ufc:endeavor@test.ufc.com/events?disableAnimations",
+      "referenceUrl": "https://www.ufc.com/events?disableAnimations",
+      "selectors": [
+        "document"
+      ],
+      "delay": 5000,
+      "misMatchThreshold": 0.1,
+      "onReadyScript": "onReady.js",
+      "readyTimeout": 120000
+    },
+    {
+      "label": "Scenario 4: athletes",
+      "url": "https://ufc:endeavor@test.ufc.com/athletes?disableAnimations",
+      "referenceUrl": "https://www.ufc.com/athletes?disableAnimations",
+      "selectors": [
+        "document"
+      ],
+      "delay": 5000,
+      "misMatchThreshold": 0.1,
+      "onReadyScript": "onReady.js",
+      "readyTimeout": 120000
+    },
+    {
+      "label": "Scenario 5: /",
+      "url": "https://ufc:endeavor@test.ufc.com/?disableAnimations",
+      "referenceUrl": "https://www.ufc.com/?disableAnimations",
+      "selectors": [
+        "document"
+      ],
+      "delay": 5000,
+      "misMatchThreshold": 0.1,
+      "onReadyScript": "onReady.js",
+      "readyTimeout": 120000
+    },
+    {
+      "label": "Scenario 6: 30",
+      "url": "https://ufc:endeavor@test.ufc.com/30?disableAnimations",
+      "referenceUrl": "https://www.ufc.com/30?disableAnimations",
+      "selectors": [
+        "document"
+      ],
+      "delay": 5000,
+      "misMatchThreshold": 0.1,
+      "onReadyScript": "onReady.js",
+      "readyTimeout": 120000
+    },
+    {
+      "label": "Scenario 7: 300",
+      "url": "https://ufc:endeavor@test.ufc.com/300?disableAnimations",
+      "referenceUrl": "https://www.ufc.com/300?disableAnimations",
+      "selectors": [
+        "document"
+      ],
+      "delay": 5000,
+      "misMatchThreshold": 0.1,
+      "onReadyScript": "onReady.js",
+      "readyTimeout": 120000
+    },
+    {
+      "label": "Scenario 8: tickets",
+      "url": "https://ufc:endeavor@test.ufc.com/tickets?disableAnimations",
+      "referenceUrl": "https://www.ufc.com/tickets?disableAnimations",
+      "selectors": [
+        "document"
+      ],
+      "delay": 5000,
+      "misMatchThreshold": 0.1,
+      "onReadyScript": "onReady.js",
+      "readyTimeout": 120000
+    },
+    {
+      "label": "Scenario 9: ufc-fight-pass-invitational",
+      "url": "https://ufc:endeavor@test.ufc.com/ufc-fight-pass-invitational?disableAnimations",
+      "referenceUrl": "https://www.ufc.com/ufc-fight-pass-invitational?disableAnimations",
+      "selectors": [
+        "document"
+      ],
+      "delay": 5000,
+      "misMatchThreshold": 0.1,
+      "onReadyScript": "onReady.js",
+      "readyTimeout": 120000
+    },
+    {
+      "label": "Scenario 10: road-to-ufc",
+      "url": "https://ufc:endeavor@test.ufc.com/road-to-ufc?disableAnimations",
+      "referenceUrl": "https://www.ufc.com/road-to-ufc?disableAnimations",
+      "selectors": [
+        "document"
+      ],
+      "delay": 5000,
+      "misMatchThreshold": 0.1,
+      "onReadyScript": "onReady.js",
+      "readyTimeout": 120000
+    },
+    {
+      "label": "Scenario 11: dwcs",
+      "url": "https://ufc:endeavor@test.ufc.com/dwcs?disableAnimations",
+      "referenceUrl": "https://www.ufc.com/dwcs?disableAnimations",
+      "selectors": [
+        "document"
+      ],
+      "delay": 5000,
+      "misMatchThreshold": 0.1,
+      "onReadyScript": "onReady.js",
+      "readyTimeout": 120000
+    },
+    {
+      "label": "Scenario 12: ufc-hall-of-fame",
+      "url": "https://ufc:endeavor@test.ufc.com/ufc-hall-of-fame?disableAnimations",
+      "referenceUrl": "https://www.ufc.com/ufc-hall-of-fame?disableAnimations",
+      "selectors": [
+        "document"
+      ],
+      "delay": 5000,
+      "misMatchThreshold": 0.1,
+      "onReadyScript": "onReady.js",
+      "readyTimeout": 120000
+    },
+    {
+      "label": "Scenario 13: connect",
+      "url": "https://ufc:endeavor@test.ufc.com/connect?disableAnimations",
+      "referenceUrl": "https://www.ufc.com/connect?disableAnimations",
+      "selectors": [
+        "document"
+      ],
+      "delay": 5000,
+      "misMatchThreshold": 0.1,
+      "onReadyScript": "onReady.js",
+      "readyTimeout": 120000
+    },
+    {
+      "label": "Scenario 14: foundation",
+      "url": "https://ufc:endeavor@test.ufc.com/foundation?disableAnimations",
+      "referenceUrl": "https://www.ufc.com/foundation?disableAnimations",
+      "selectors": [
+        "document"
+      ],
+      "delay": 5000,
+      "misMatchThreshold": 0.1,
+      "onReadyScript": "onReady.js",
+      "readyTimeout": 120000
+    },
+    {
+      "label": "Scenario 15: athlete/khabib-nurmagomedov",
+      "url": "https://ufc:endeavor@test.ufc.com/athlete/khabib-nurmagomedov?disableAnimations",
+      "referenceUrl": "https://www.ufc.com/athlete/khabib-nurmagomedov?disableAnimations",
+      "selectors": [
+        "document"
+      ],
+      "delay": 5000,
+      "misMatchThreshold": 0.1,
+      "onReadyScript": "onReady.js",
+      "readyTimeout": 120000
+    },
+    {
+      "label": "Scenario 16: event/ufc-229#7406",
+      "url": "https://ufc:endeavor@test.ufc.com/event/ufc-229#7406?disableAnimations",
+      "referenceUrl": "https://www.ufc.com/event/ufc-229#7406?disableAnimations",
+      "selectors": [
+        "document"
+      ],
+      "delay": 5000,
+      "misMatchThreshold": 0.1,
+      "onReadyScript": "onReady.js",
+      "readyTimeout": 120000
+    }
+  ],
+  "paths": {
+    "bitmaps_reference": "backstop_data/2025-05-19/bitmaps_reference",
+    "bitmaps_test": "backstop_data/2025-05-19/bitmaps_test",
+    "engine_scripts": "backstop_data/engine_scripts",
+    "html_report": "backstop_data/2025-05-19/html_report",
+    "ci_report": "backstop_data/2025-05-19/ci_report"
+  },
+  "report": [
+    "browser"
+  ],
+  "engine": "puppeteer",
+  "engineOptions": {
+    "args": [
+      "--no-sandbox"
+    ]
+  },
+  "asyncCaptureLimit": 5,
+  "asyncCompareLimit": 50
+}

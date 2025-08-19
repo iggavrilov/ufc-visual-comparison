@@ -1,0 +1,16 @@
+trending/all
+rankings
+events
+athletes
+/
+30
+300
+tickets
+ufc-fight-pass-invitational
+road-to-ufc
+dwcs
+ufc-hall-of-fame
+connect
+foundation
+athlete/khabib-nurmagomedov
+event/ufc-229#7406
